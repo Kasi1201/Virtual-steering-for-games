@@ -68,3 +68,8 @@ The design emphasizes low-latency feedback, visible state, and easy threshold tu
 ## Next improvements
 
 Calibration mode, configurable key bindings, smoothing filters, confidence thresholds, safety timeouts, and a game-independent input adapter would make this prototype more robust.
+
+
+## Interface direction
+
+The UI direction combines responsive product design with glassmorphism surfaces, layered gradients, soft depth, and purposeful motion. 3D-inspired cards, hover elevation, clear visual hierarchy, and state-aware color help users understand the product without overwhelming the workflow. Any motion should remain responsive, keyboard-friendly, readable on small screens, and respectful of reduced-motion preferences.
