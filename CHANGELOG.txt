@@ -1,0 +1,8 @@
+VERSION 2
+---------
+- Replaced close-hand braking with a single open-palm five-finger gesture.
+- Corrected mirrored left/right steering mapping.
+- Added steering hysteresis and faster smoothing.
+- Added runtime steering inversion with the I key.
+- Added visible sent-key diagnostics.
+- Removed simultaneous W+S output during braking.
