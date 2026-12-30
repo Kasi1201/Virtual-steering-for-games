@@ -46,3 +46,25 @@ This project shows applied computer vision, real-time event processing, calibrat
 ## Limitations and next steps
 
 The prototype depends on camera lighting and hand visibility. A production version could add a calibration screen, configurable key bindings, smoothing filters, safety timeouts, and a game-independent input adapter.
+
+
+## System design
+
+The application follows a real-time loop:
+
+```text
+Webcam frame → Hand landmarks → Gesture interpretation → Control state → Keyboard event → On-screen feedback
+```
+
+The design emphasizes low-latency feedback, visible state, and easy threshold tuning. It is intentionally small enough to understand while still demonstrating an applied computer-vision pipeline.
+
+## Engineering challenges
+
+- Camera lighting and hand pose change the quality of landmark detection.
+- Raw movement can feel noisy without smoothing or calibration.
+- Input automation needs safe exit behavior.
+- Gesture mappings must be discoverable and configurable.
+
+## Next improvements
+
+Calibration mode, configurable key bindings, smoothing filters, confidence thresholds, safety timeouts, and a game-independent input adapter would make this prototype more robust.
